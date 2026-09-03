@@ -1,0 +1,11 @@
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="20" y1="12" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2142f" />
+      <stop offset="100%" stop-color="#7a0c1e" />
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#0a0a0b" />
+  <polygon points="60.00,12.00 66.51,44.29 93.94,26.06 75.71,53.49 108.00,60.00 75.71,66.51 93.94,93.94 66.51,75.71 60.00,108.00 53.49,75.71 26.06,93.94 44.29,66.51 12.00,60.00 44.29,53.49 26.06,26.06 53.49,44.29" fill="url(#g)" />
+  <circle cx="60" cy="60" r="9" fill="#0a0a0b" stroke="#f5f5f4" stroke-width="1.5" />
+</svg>
