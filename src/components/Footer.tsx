@@ -95,7 +95,7 @@ export function Footer() {
           <p className="text-xs text-muted-foreground">
             Site desenvolvido por{" "}
             <a
-              href="https://portfoliodevaqn.netlify.app"
+              href="https://devaqn.site"
               target="_blank"
               rel="noreferrer"
               className="text-foreground/80 hover:text-primary"
